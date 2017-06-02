@@ -1,5 +1,3 @@
-# API
-
 ```
 [GET] https://cityio.media.mit.edu
 ```
