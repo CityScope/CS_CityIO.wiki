@@ -1,6 +1,8 @@
 Welcome to the CityIOServer wiki!
 
-# Data Mapping
+# Data formats 
+
+## Mapping of id's and blocks
 The following is the mapping of ids and block representations. 
 
 Data typeId is a signed int. 
