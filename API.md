@@ -1,3 +1,4 @@
+## list available tables
 ```
 [GET] https://cityio.media.mit.edu
 ```
