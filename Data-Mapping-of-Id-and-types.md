@@ -1,4 +1,4 @@
-# Mapping of id's and type representations for blocks
+Mapping of id's and type representations for blocks
 The following is the mapping of ids and block representations. 
 
 Data typeId is a signed int. 
