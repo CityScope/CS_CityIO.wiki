@@ -1,5 +1,6 @@
 Welcome to the cityio server wiki!
-to test the example files we recommend cloning by the following command
+
+To simply test the example files we recommend cloning by the following command
 
 ```
 git clone https://github.com/mitimedialab/cityioserver --recursive --depth=1
