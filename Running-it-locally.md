@@ -13,6 +13,7 @@ tested on OS 10.12
   ``` npm install ```
 
 4. get firebase_credentials.json from Yasushi
+
   you can optionally create a firebase project and use that one
 
 5. build and run
