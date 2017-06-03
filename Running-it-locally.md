@@ -12,7 +12,7 @@ This page will show how to run the server script locally
 
 4. get firebase_credentials.json from Yasushi
 
-    you can optionally create a firebase project and use that one
+    you can optionally [create a firebase project and usethe credential file for that](https://firebase.google.com/docs/admin/setup) (under'Initialize the SDK'). Note that the program expects a 'firebase_credentials.json' in root having this information. 
 
 5. build and run
   ``` npm run build ```
