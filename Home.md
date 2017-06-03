@@ -1,8 +1,13 @@
 Welcome to the cityio server wiki!
+to test the example files we recommend cloning by the following command
+
+```
+git clone https://github.com/mitimedialab/cityioserver --recursive --depth=1
+```
 
 - [API](https://github.com/mitmedialab/cityioserver/wiki/API)
 
-    shows the endpoint urls for clients to operate various request through HTTP. (ex. Getting a table data, Updating table data... etc.)
+    shows the endpoint URLs for clients to operate various request through HTTP. (ex. Getting a table data, Updating table data... etc.)
 
 - [Client Examples](https://github.com/mitmedialab/cityioserver/wiki/Client-Examples)
 
