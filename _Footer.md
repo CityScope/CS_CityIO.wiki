@@ -1,1 +1,1 @@
-[production server](https://cityio.media.mit.edu/)
+[go to production server](https://cityio.media.mit.edu/)
