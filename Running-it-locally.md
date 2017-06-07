@@ -7,6 +7,14 @@ This page will show how to run the server script locally
 2. install typescript
   ``` npm install -g typescript ```
 
+3. clone this repository
+```
+git clone https://github.com/mitmedialab/cityioserver -depth=1
+
+cd cityioserver
+```
+
+
 3. gather local dependencies
   ``` npm install ```
 
