@@ -55,9 +55,9 @@ An array of strings to indicate the representation of elements in ```grid```. No
 
 A breakdown containing the necessary mapping of data inside each block. This can be taken as the enumerator field, that you can have a verbose explanation of data types. By default, the "type" has a mapping of what each block indicates.
 
-    ```
-    "type": {"0": "RL", "1": "RM", "2": "RS"}
-    ```
+```
+"type": {"0": "RL", "1": "RM", "2": "RS"}
+```
 
 ## ```grid```(2D list)
 
