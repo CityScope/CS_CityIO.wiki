@@ -42,7 +42,7 @@ Contains global data that explains the rest of the data. The header data should 
 Contains spacial data that indicates the size, location and the physical resolution of the table data. 
 
 - ```row``` (unsigned short): the number of rows for the table
-- ```column`` (unsigned short): the number of columns for the table
+- ```column``` (unsigned short): the number of columns for the table
 - ``` latitude ``` (double): latitude value in decimals (not in degrees)
 - ``` longitude ``` (double): longitude value in decimals 
 - ``` cellSize ``` (float): the physical size of one cell's edge
