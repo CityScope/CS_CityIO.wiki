@@ -29,7 +29,7 @@ before the specification of this format, the following shows an example of a 1 x
 
 ## criteria
 
-They are lots of tradeoffs and ways to format data. Even performance has its own tradeoffs, you might want to minimise the size for network load and transfer speed, but redundancy sometimes works for reducing the number of loops. Our focus was to have an efficient for explaining it to people, in other words, lowering the transaction cost for describing the table to a new lab member, while compact enough that we wouldn't worry about polluting the network.
+They are lots of tradeoffs and ways to format data. Even performance has its own tradeoffs, you might want to minimise the size for network load and transfer speed, but redundancy sometimes works for reducing the number of loops in clients. Our focus was to have an efficient way for explaining it to people, in other words, lowering the transaction cost for describing the table to a new lab member, while compact enough that we wouldn't worry about polluting the network.
 
 # Data Format
 
@@ -62,15 +62,16 @@ A breakdown containing the necessary mapping of data inside each block. This can
 ## ```grid```(2D list)
 
 The meat part of the data. The direction of the data is illustrated below. The order of the data is defined inside the ```header/block``` section.
-
+```
 |  0 |  1 |  2 |  3 |
 |  4 |  5 |  6 |  7 |
 |  8 |  9 | 10 | 11 |
 | 12 | 13 | 14 | 15 |
+```
 
 ## ```objects```
 
-Flexible area that you can put whatever field you want, the difference defining an arbitrary data elsewhere is version tracking and comparison, elements in ```grid``` and ```objects``` will be taken account when comparing two states.
+Flexible area that you can put whatever field you want, the difference defining an arbitrary data elsewhere is version tracking and comparison. Elements in ```grid``` and ```objects``` will be taken account when comparing two states.
 
  
 
