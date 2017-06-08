@@ -19,7 +19,7 @@ before the specification of this format, the following shows an example of a 1 x
     "mapping": {"type":{"0":"RL", "1":"RM", "2":"RS", "3":"OL", "4":"OM", "5":"OS", "6":"ROAD"} }
   },
   "grid" : [
-    [0, 0, 90, 0, 30, 1]
+    [0, 0, 90, 0, 30.0, 1]
   ],
   "objects" : {
     "sliders":[0.2, 0.3, 0.4], "totalPopulation": 50
@@ -68,12 +68,17 @@ The meat part of the data. The direction of the data is illustrated below. The o
 |  8 |  9 | 10 | 11 |
 | 12 | 13 | 14 | 15 |
 ```
-
 ## ```objects```
 
 Flexible area that you can put whatever field you want, the difference defining an arbitrary data elsewhere is version tracking and comparison. Elements in ```grid``` and ```objects``` will be taken account when comparing two states.
 
- 
+# Definition of data types
+
+| type | description |
+| --- | --- |
+| array | series of ordered data with the same type |
+| list | series of ordered data having different data types |
+| dictionary | key-value data |
 
 
 
