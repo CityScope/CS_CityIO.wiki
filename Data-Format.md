@@ -61,7 +61,7 @@ A breakdown containing the necessary mapping of data inside each block. This can
 
 ## ```grid```(2D list)
 
-The meat part of the data. The direction of the data is illustrated below. The order of the data is defined inside the ```header/block``` section.
+The meat part of the data. The direction of the data is illustrated below. The order of each single block is defined according to the ```header/block``` section.
 ```
 |  0 |  1 |  2 |  3 |
 |  4 |  5 |  6 |  7 |
