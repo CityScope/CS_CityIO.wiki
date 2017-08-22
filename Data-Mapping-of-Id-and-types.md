@@ -40,6 +40,17 @@ the [mapping is also provided as a JSON format](https://cityio.media.mit.edu/tab
 | PARKING | |
 
 
+## Density Number
+Right now we are using this value for the Volpe Project (it might change according to the city studied)
+
+| type | density |
+| --- | --- |
+| RL | 89 sqm/ppl|
+| RM | 55 sqm/ppl|
+| RS | 15 sqm/ppl |
+| OL | 30 sqm/ppl |
+| OM | 18 sqm/ppl |
+| OS | 5 sqm/ppl|
 
 
 
