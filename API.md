@@ -36,7 +36,7 @@ https://cityio.media.mit.edu/table/update/:tableName is **deprecated**
 
 ## delete table data
 ```
-[GET] https://cityio.media.mit.edu/api/clear/:tablename
+[GET] https://cityio.media.mit.edu/api/table/clear/:tablename
 ```
 params:
   
