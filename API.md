@@ -18,7 +18,7 @@ https://cityio.media.mit.edu/table/:tableName is **deprecated**
 
 ## post table data
 ```
-[POST] https://cityio.media.mit.edu/api/update/:tableName
+[POST] https://cityio.media.mit.edu/api/table/update/:tableName
 ```
 params:
 
