@@ -30,7 +30,7 @@ before the specification of this format, the following shows an example of a 1 x
   },
   "meta" : {
     "apiv": "v0.2",
-    "timestamp": "1517076690",
+    "timestamp": 1517076690,
     "id": "eWRhpRV"
   },
   "grid" : [
