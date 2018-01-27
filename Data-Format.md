@@ -51,11 +51,12 @@ Contains global data that explains the rest of the data. The header data should 
 
 Contains spacial data that indicates the size, location and the physical resolution of the table data. 
 
+- ```slug``` (string) : a unique name of each table
 - ```row``` (unsigned short): the number of rows for the table
 - ```column``` (unsigned short): the number of columns for the table
 - ``` latitude ``` (double): latitude value in decimals (not in degrees)
 - ``` longitude ``` (double): longitude value in decimals 
-- ``` cellSize ``` (float): the physical size of one cell's edge
+- ``` cellSize ``` (float): the physical size in meters of one cell's edge
 
 ### ```block``` (array)
 
@@ -68,6 +69,13 @@ A breakdown containing the necessary mapping of data inside each block. This can
 ```
 "type": {"0": "RL", "1": "RM", "2": "RS"}
 ```
+
+## ```meta```
+meta data reserved for server script.
+
+- ```id``` (GUID): a unique id for each table state
+- ```timestamp``` (int): timestamp indicating when the table was recieved
+- ```apiv``` (string): api's version 
 
 ## ```grid```(2D list)
 
