@@ -28,6 +28,11 @@ before the specification of this format, the following shows an example of a 1 x
     "block": ["x", "y", "rotation", "type", "height", "mask"],
     "mapping": {"type":{"0":"RL", "1":"RM", "2":"RS", "3":"OL", "4":"OM", "5":"OS", "6":"ROAD"} }
   },
+  "meta" : {
+    "apiv": "v0.2",
+    "timestamp": "1517076690",
+    "id": "eWRhpRV"
+  },
   "grid" : [
     [0, 0, 90, 0, 30.0, 1]
   ],
