@@ -59,10 +59,11 @@ Contains spacial data that indicates the size, location and the physical resolut
 - ```name``` (string) : a unique name of each table
 - ```row``` (unsigned short): the number of rows for the table
 - ```column``` (unsigned short): the number of columns for the table
-- ``` latitude ``` (double): latitude value in decimals (not in degrees) starts upper left corner
+- ``` latitude ``` (double): latitude value in decimals (not in degrees) starts north west corner of the physical table?
 - ``` longitude ``` (double): longitude value in decimals 
 - ``` rotation ```` (double): the clockwise rotation of the whole table?
 - ``` cellSize ``` (float): the physical size in **meters** of one cell's edge
+- ``` (projection) ``` (string): the projection format
 
 ### ```block``` (array)
 
