@@ -66,8 +66,9 @@ Contains spacial data that indicates the size, location and the physical resolut
 - ``` (projection) ``` (string): the projection format
 
 ### ```block``` (array)
--> header?
+-> x, y, height, rot
 An array of strings to indicate the representation of elements in ```grid```. Note it is an array, which is takes account on the order of the information. A Typical ```block``` element will start with ```"x", "y", "rot", "type"```.
+
 
 ### ```mapping``` (dictionary)
 
