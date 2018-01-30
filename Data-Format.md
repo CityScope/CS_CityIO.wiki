@@ -56,12 +56,13 @@ Contains global data that explains the rest of the data. The header data should 
 
 Contains spacial data that indicates the size, location and the physical resolution of the table data. 
 
-- ```slug``` (string) : a unique name of each table
+- ```name``` (string) : a unique name of each table
 - ```row``` (unsigned short): the number of rows for the table
 - ```column``` (unsigned short): the number of columns for the table
-- ``` latitude ``` (double): latitude value in decimals (not in degrees)
+- ``` latitude ``` (double): latitude value in decimals (not in degrees) starts upper left corner
 - ``` longitude ``` (double): longitude value in decimals 
-- ``` cellSize ``` (float): the physical size in meters of one cell's edge
+- ``` rotation ```` (double): the clockwise rotation of the whole table?
+- ``` cellSize ``` (float): the physical size in **meters** of one cell's edge
 
 ### ```block``` (array)
 
