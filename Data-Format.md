@@ -66,7 +66,7 @@ Contains spacial data that indicates the size, location and the physical resolut
 - ``` (projection) ``` (string): the projection format
 
 ### ```block``` (array)
-
+-> header?
 An array of strings to indicate the representation of elements in ```grid```. Note it is an array, which is takes account on the order of the information. A Typical ```block``` element will start with ```"x", "y", "rot", "type"```.
 
 ### ```mapping``` (dictionary)
@@ -79,7 +79,7 @@ A breakdown containing the necessary mapping of data inside each block. This can
 
 ## ```meta```
 meta data reserved for server script.
-
+-> outside the header
 - ```id``` (GUID): a unique id for each table state
 - ```timestamp``` (int): timestamp indicating when the table was recieved
 - ```apiv``` (string): api's version 
