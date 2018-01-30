@@ -6,7 +6,7 @@ different tables may have different mappings.
 
 Data typeId is a signed int. 
 
-the [mapping is also provided as a JSON format](https://cityio.media.mit.edu/table/cityio_meta)
+the [mapping is also provided as a JSON format](https://cityio.media.mit.edu/api/table/cityio_meta)
 
 | Id | Type (v0.1) |
 | -- | ----------- |
