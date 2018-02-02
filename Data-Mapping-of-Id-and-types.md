@@ -1,14 +1,12 @@
-Mapping of id's and type representations for blocks
+The following is an example of the mapping of ids and block representations. 
 
-The following is the mapping of ids and block representations. 
-
-different tables may have different mappings.
+starting from [API v2.0](Data Format) different tables may have different mappings.
 
 Data typeId is a signed int. 
 
 the [mapping is also provided as a JSON format](https://cityio.media.mit.edu/api/table/cityio_meta)
 
-| Id | Type (v0.1) |
+| Id | Type |
 | -- | ----------- |
 | -2 | MASK_TABLE_BOUNDS |
 | -1 | MASK_INTERACTIVE |
@@ -51,8 +49,6 @@ Right now we are using this value for the Volpe Project (it might change accordi
 | OL | 30 sqm/ppl |
 | OM | 18 sqm/ppl |
 | OS | 5 sqm/ppl|
-
-
 
 Originally taken from [ChangingPlaces/Andorra/Grasshopper Repo](https://github.com/ChangingPlaces/Andorra/tree/master/Grasshopper)
 
