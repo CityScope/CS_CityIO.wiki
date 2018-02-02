@@ -13,7 +13,7 @@ This is a proposal for the next version of the table.
 # Introduction
 
 ## Minimal Example of 1 x 1 grid
-before the specification of this format, the following shows an example of a 1 x 1 grid.
+before the specification of this format, the following shows a minimal example. Note that this format is the minimal standard. Each table is ok to have additional information.
 
 ```json
 {
@@ -23,21 +23,23 @@ before the specification of this format, the following shows an example of a 1 x
       "col": 1, 
       "latitude":42.360357,
       "longitude": -71.087264,
+      "rotation": 0.1,
       "cellSize": 10
     },
-    "block": ["x", "y", "rotation", "type", "height", "mask"],
-    "mapping": {"type":{"0":"RL", "1":"RM", "2":"RS", "3":"OL", "4":"OM", "5":"OS", "6":"ROAD"} }
+    "block": ["x", "y", "rotation", "type", "height"],
+    "mapping": {
+      "type":{"0":"RL", "1":"RM", "2":"RS", "3":"OL", "4":"OM", "5":"OS", "6":"ROAD"} // example, not requried
+    }
   },
   "meta" : {
-    "apiv": "v0.2",
+    "apiv": "v2.0",
     "timestamp": 1517076690,
     "id": "eWRhpRV"
   },
   "grid" : [
-    [0, 0, 90, 0, 30.0, 1]
+    [0, 0, 90, 0, 30.0]
   ],
   "objects" : {
-    "sliders":[0.2, 0.3, 0.4], "totalPopulation": 50
   }
 }
 ```
@@ -73,14 +75,13 @@ An array of strings to indicate the representation of elements in ```grid```. No
 ### ```mapping``` (dictionary)
 
 A breakdown containing the necessary mapping of data inside each block. This can be taken as the enumerator field, that you can have a verbose explanation of data types. By default, the "type" has a mapping of what each block indicates.
-
+Note that you can have multiple mappings, for things like ```mask```.
 ```
 "type": {"0": "RL", "1": "RM", "2": "RS"}
 ```
 
 ## ```meta```
 meta data reserved for server script.
--> outside the header
 - ```id``` (GUID): a unique id for each table state
 - ```timestamp``` (int): timestamp indicating when the table was recieved
 - ```apiv``` (string): api's version 
@@ -96,7 +97,7 @@ The meat part of the data. The direction of the data is illustrated below. The o
 ```
 ## ```objects```
 
-Flexible area that you can put whatever field you want, the difference defining an arbitrary data elsewhere is version tracking and comparison. Elements in ```grid``` and ```objects``` will be taken account when comparing two states.
+Flexible area that you can put whatever field you want. This is a place you want for global variables could potentially change.
 
 # Definition of data types
 
