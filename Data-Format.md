@@ -19,6 +19,7 @@ before the specification of this format, the following shows a minimal example. 
 {
   "header" : {
     "spatial": { 
+      "name" : "hello_table",
       "row" : 1,
       "col": 1, 
       "latitude":42.360357,
