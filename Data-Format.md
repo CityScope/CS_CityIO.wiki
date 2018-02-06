@@ -55,26 +55,29 @@ They are lots of tradeoffs and ways to format data. Even performance has its own
 
 Contains global data that explains the rest of the data. The header data should be defined for each table, and it is unlikely to change through different states.
 
+### ```name``` (string)
+
 ### ```spatial``` (dictionary)
 
 Contains spacial data that indicates the size, location and the physical resolution of the table data. 
 
-- ```name``` (string) : a unique name of each table
 - ```row``` (unsigned short): the number of rows for the table
 - ```column``` (unsigned short): the number of columns for the table
 - ``` latitude ``` (double): latitude value in decimals (not in degrees) starts north west corner of the physical table?
-- ``` longitude ``` (double): longitude value in decimals 
-- ``` rotation ``` (double): the clockwise rotation of the whole table?
+- ``` longitude ``` (double): longitude value in decimals
+- ``` physical_latitude ```
+- ``` physical_longitude ```
+- ``` rotation ``` (double): the clockwise rotation of the whole table? rotation of the x axis relative to the ```latitude``` and ```longitude```
 - ``` cellSize ``` (float): the physical size in **meters** of one cell's edge
-- ``` (projection) ``` (string): the projection format
 
 ### ```block``` (array)
--> x, y, height, rot
+each table is different
+-> example height, rot, type 
 An array of strings to indicate the representation of elements in ```grid```. Note it is an array, which is takes account on the order of the information. A Typical ```block``` element will start with ```"x", "y", "rot", "type"```.
 
 
 ### ```mapping``` (dictionary)
-
+each table is different
 A breakdown containing the necessary mapping of data inside each block. This can be taken as the enumerator field, that you can have a verbose explanation of data types. By default, the "type" has a mapping of what each block indicates.
 Note that you can have multiple mappings, for things like ```mask```.
 ```
@@ -83,6 +86,7 @@ Note that you can have multiple mappings, for things like ```mask```.
 
 ## ```meta```
 meta data reserved for server script.
+server will take care of this.
 - ```id``` (GUID): a unique id for each table state
 - ```timestamp``` (int): timestamp indicating when the table was recieved
 - ```apiv``` (string): api's version 
