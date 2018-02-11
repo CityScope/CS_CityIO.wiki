@@ -33,7 +33,7 @@ Contains spacial data that indicates the size, location and the physical resolut
 - ``` cellSize ``` (float): the physical size in **meters** of one cell's edge. 
 
 ### ```block``` (array)
-An array of strings to indicate the representation of elements in ```grid```. Note it is an array, which is takes account on the order of the information. A Typical ```block``` element will start with ```"x", "y", "rot", "type"```, but may different across tables.
+An array of strings to indicate the representation of elements in ```grid```. Note it is an array, which is takes account on the order of the information. A Typical ```block``` element will start with ```"type", "height", "rotation"```, but may different across tables.
 
 ### ```mapping``` (dictionary)
 A breakdown containing the necessary mapping of data inside each block. This can be taken as the enumerator field, that you can have a verbose explanation of data types. Often, the "type" field has a mapping of what each block indicates.
