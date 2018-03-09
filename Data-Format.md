@@ -5,11 +5,12 @@ This is the existing version of the table
  "objects":{"toggle4":0,"density":[1,1,12,19,19,3],"IDMax":15,"pop_young":0,"dockID":-1,"slider1":0.95,"dockRotation":0,"pop_old":0,"pop_mid":0,"toggle1":5,"toggle2":0,"toggle3":0},"id":"-Kj4L11NdrdbhHCcGGPo","timestamp":1493664538794}
 ```
 
-# version 2
+# version 2.1 (italic text is whats new in 2.1)
 
 ## Example of 20 x 20 grid
 An example of the new version could be found [here](https://cityio.media.mit.edu/api/table/virtual_table).
 Note that this format is a minimal protocol. It's ok to have additional information in different tables.
+_fields with * are optional._
 
 ## ```header``` (dictionary)
 
@@ -31,6 +32,9 @@ Contains spacial data that indicates the size, location and the physical resolut
 - ``` physical_longitude ``` (double): latitude of the physical location where the table is situated.
 - ``` rotation ``` (double): the clockwise rotation of table in **degrees**. It is x axis relative to the ```latitude``` and ```longitude```.
 - ``` cellSize ``` (float): the physical size in **meters** of one cell's edge. 
+
+### ```owner*``` (array) _new_
+field indicating the owner of the table. An object that has, "name, title, institution" (all strings).
 
 ### ```block``` (array)
 An array of strings to indicate the representation of elements in ```grid```. Note it is an array, which is takes account on the order of the information. A Typical ```block``` element will start with ```"type", "height", "rotation"```, but may different across tables.
