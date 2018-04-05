@@ -22,7 +22,7 @@ the name of the table. It is the unique key and should match the regex /\w+/g ([
 
 ### ```spatial``` (dictionary)
 
-Contains spacial data that indicates the size, location and the physical resolution of the table data. 
+Contains spatial data that indicates the size, location and the physical resolution of the table data. 
 
 - ```row``` (unsigned short): the number of rows for the table
 - ```column``` (unsigned short): the number of columns for the table
