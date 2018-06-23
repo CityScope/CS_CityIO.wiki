@@ -1,3 +1,8 @@
+## dev endpoints
+endpoints in development will have /dev before the api
+
+```https://cityio.media.mit.edu/dev/api/table/:tableName```
+
 ## list available tables
 ```
 [GET] https://cityio.media.mit.edu
