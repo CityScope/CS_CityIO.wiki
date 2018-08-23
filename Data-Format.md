@@ -48,7 +48,7 @@ Note that you can have multiple mappings, for things like ```mask```.
 
 ## ```meta```
 meta data reserved for the backend. The server will insert these values.
-- ```id``` (GUID): a unique id for each table state
+- ```id``` (GUID): hash(sha256, overkill) of the grid_data
 - ```timestamp``` (int): UNIX epoch timestamp indicating when the table was received in the server. Milliseconds.
 - ```apiv``` (string): api's version (which is 2)
 
