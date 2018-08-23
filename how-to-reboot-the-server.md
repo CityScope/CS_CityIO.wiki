@@ -6,7 +6,7 @@
 
 -> autoboot may be working, check if the endpoints are back, if not
 
-4. ssh username@cityio.media.mit.edu
+4. ```ssh username@cityio.media.mit.edu```
 
 5. ```cd /Users/Shared/CS_CityIO_Backend```
 
