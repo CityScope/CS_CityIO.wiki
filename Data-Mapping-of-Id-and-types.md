@@ -4,7 +4,7 @@ starting from [API v2.0](Data Format) different tables may have different mappin
 
 Data typeId is a signed int. 
 
-the [mapping is also provided as a JSON format](https://cityio.media.mit.edu/api/table/cityio_meta)
+the [mapping is also provided as a JSON format](https://cityio.media.mit.edu/api/table/citymatrix_volpe)
 
 | Id | Type |
 | -- | ----------- |
