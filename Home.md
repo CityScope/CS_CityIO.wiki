@@ -1,10 +1,24 @@
-Welcome to the cityio server wiki!
+# What is CityIO?
 
-To simply test the example files we recommend cloning by the following command
+- server program (FYI, written in [Go lang](https://golang.org))
+  - saves tables to have different software (visualization, simulation) read/write information
+  - exposes a REST API (=url's) to serve json files, representiving table info
+  - yes, its centralized
+![](https://rgnn.org/wp-content/uploads/2018/08/culture-gap-750x500.jpg)
+- [bridge] communication protocol to have several clients work together
+  - specifing what kind of data format most suits for all (with a hint of politics)
+- enforce collaboration
 
-```
-git clone https://github.com/mitimedialab/cityioserver --recursive --depth=1
-```
+# future plans
+- caching, hashing
+  - Number of simulation solvers (*GAMA, Ai, ChoiceModels) are growing. (2018 trend of cityscope project?)
+    - It is functionally useful to have methods to cache and archive table states, to reduce redundant computation.
+    - It is, research wise, interesting to save the state of tables and being able to compare different proposals.
+- ergonimics on endpoints
+  - currently very crude endpoint design, can be improved using sophisticated queries (w/ backward compat)
+- decentralize
+
+# Resources
 
 - [API](https://github.com/mitmedialab/cityioserver/wiki/API)
 
