@@ -1,15 +1,19 @@
 # What is CityIO?
 
+# A cultural bridge
+![](https://rgnn.org/wp-content/uploads/2018/08/culture-gap-750x500.jpg)
+- communication protocol to have several clients work together
+  - specifing what kind of data format most suits for all (with a hint of politics)
+
+- (lower case)architecture to enforce collaboration within network
+
 - server program (FYI, written in [Go lang](https://golang.org))
   - saves tables to have different software (visualization, simulation) read/write information
   - exposes a REST API (=url's) to serve json files, representiving table info
   - yes, its centralized
-![](https://rgnn.org/wp-content/uploads/2018/08/culture-gap-750x500.jpg)
-- [bridge] communication protocol to have several clients work together
-  - specifing what kind of data format most suits for all (with a hint of politics)
-- enforce collaboration
 
-# future plans
+
+# future plans (2018 fall present)
 - caching, hashing
   - Number of simulation solvers (*GAMA, Ai, ChoiceModels) are growing. (2018 trend of cityscope project?)
     - It is functionally useful to have methods to cache and archive table states, to reduce redundant computation.
