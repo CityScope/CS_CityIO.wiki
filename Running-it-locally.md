@@ -9,7 +9,7 @@ This page will show how to run the server script locally
 
 3. clone this repository
 ```
-git clone https://github.com/mitmedialab/cityioserver -depth=1
+git clone https://github.com/mitmedialab/cityioserver --depth=1
 
 cd cityioserver
 ```
