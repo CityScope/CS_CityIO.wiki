@@ -4,8 +4,12 @@ This page will show how to run the server script locally
 
 1. install golang
 
-3. clone this repository & cd
+(set up your GO_PATH, if you haven't done that already)
 
-4. ```go run main.go```
+3. clone this repository & cd into your GO_PATH
+
+4. ```go get``` to install the dependencies
+
+5. ```go run main.go```
   
-5. check in your browser (http://localhost:8080)
+6. check in your browser (http://localhost:8080)
