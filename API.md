@@ -1,3 +1,7 @@
+## [welcome page](https://cityio.media.mit.edu) with links to available tables
+
+https://cityio.media.mit.edu
+
 ## dev endpoints
 endpoints in development will have /dev before the api
 
@@ -5,9 +9,8 @@ endpoints in development will have /dev before the api
 
 ## list available tables
 ```
-[GET] https://cityio.media.mit.edu
+[GET] https://cityio.media.mit.edu/api/tables/list
 ```
-[welcome page](https://cityio.media.mit.edu) having links to available tables
 
 ## get table data
 ```
