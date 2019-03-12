@@ -5,7 +5,7 @@
 ```
 
 ## Example of 20 x 20 grid
-An example of the new version could be found [here](https://cityio.media.mit.edu/api/table/virtual_table).
+An example of the new version could be found [here (online)](https://cityio.media.mit.edu/api/table/virtual_table) and [here (offline)](https://github.com/CityScope/CS_CityIO_Backend/blob/master/examples/virtual_table.json)
 Note that this format is a minimal protocol. It's ok to have additional information in different tables.
 _fields with * are optional._
 
