@@ -1,14 +1,20 @@
-# version 2.1 
+# CityIO Data Structure Standard version 2.1 [2018]
 
+### Note: * before a field reflects optional/suggested data
+
+## cityIO example data format 
 ```
 {"error":"","grid":[[1,0,270],[0,7,270]...[0,8,90],[4,5,90]],"id":"","objects":{},"timestamp":1528717938368,"meta":{"id":"hnkyCam","timestamp":1528717938347,"apiv":2},"header":{"spatial":{"physical_longitude":-71.087264,"cellsize":10,"longitude":-71.087264,"rotation":217,"nrows":5,"latitude":42.360357,"ncols":7,"physical_latitude":42.360357},"name":"virtual_table","block":["type","height","rotation"],"mapping":{"type":{"0":"RL","1":"RM","2":"RS","3":"OL","4":"OM","5":"OS","6":"ROAD"}},"owner":{"name":"Yasushi Sakai","title":"Research Assistant","institute":"MIT Media Lab"}}}
 ```
 
 ## Example of 20 x 20 grid
-An example of the new version could be found [here (online)](https://cityio.media.mit.edu/api/table/virtual_table) and [here (offline)](https://github.com/CityScope/CS_CityIO_Backend/blob/master/examples/virtual_table.json)
+An example of this version could be found [here (online)](https://cityio.media.mit.edu/api/table/virtual_table) and [here (offline)](https://github.com/CityScope/CS_CityIO_Backend/blob/master/examples/virtual_table.json)
 Note that this format is a minimal protocol. It's ok to have additional information in different tables.
 _fields with * are optional._
 
+____
+# Fields
+ 
 ## ```header``` (dictionary)
 
 Contains global data that explains the rest of the data. The header data should be defined for each table, and it is unlikely to change through different states.
@@ -36,7 +42,7 @@ field indicating the owner of the table. An object that has, "name, title, insti
 ### ```block``` (array)
 An array of strings to indicate the representation of elements in ```grid```. Note it is an array, which is takes account on the order of the information. A Typical ```block``` element will start with ```"type", "height", "rotation"```, but may different across tables.
 
-### ```mapping``` (dictionary)
+### ```mapping*``` (dictionary)
 A breakdown containing the necessary mapping of data inside each block. This can be taken as the enumerator field, that you can have a verbose explanation of data types. Often, the "type" field has a mapping of what each block indicates.
 Note that you can have multiple mappings, for things like ```mask```.
 ```
@@ -49,7 +55,7 @@ meta data reserved for the backend. The server will insert these values.
 - ```timestamp``` (int): UNIX epoch timestamp indicating when the table was received in the server. Milliseconds.
 - ```apiv``` (string): api's version (which is 2)
 
-## ```grid```(2D list)
+## ```grid```(Array or arrays)
 
 The meat part of the data. The direction of the data is illustrated below. The order of each single block is defined according to the ```header/block``` section.
 ```
@@ -62,7 +68,10 @@ The meat part of the data. The direction of the data is illustrated below. The o
 
 Flexible area that you can put whatever field you want. This is a place you want for global variables could potentially change.
 
-# version 1.0 
+
+____
+# Previous API version [should not be used]
+## version 1.0 
 
 This is the 1.0 format the cityIO table (only used in CityScope Volpe for now)
 ```json
