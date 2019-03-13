@@ -1,6 +1,6 @@
-The following is an example of the mapping of ids and block representations. 
+The following is an **example** of the mapping of ids and block representations. 
 
-starting from [API v2.0](Data Format) different tables may have different mappings.
+starting from [API v2.0](Data Format) **different tables may have different mappings**.
 
 Data typeId is a signed int. 
 
