@@ -1,5 +1,8 @@
 This page will show how to run the server script locally
 
+# note: this pages refers to an old not maintained GO version of cityio. The prevailing version local build will be posted here in the future. 
+
+---
 # steps
 
 1. install golang
