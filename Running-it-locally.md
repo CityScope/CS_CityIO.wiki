@@ -1,18 +1,17 @@
-This page will show how to run the server script locally
+The current version is developed using rust.
 
-# note: this pages refers to an old not maintained GO version of cityio. The prevailing version local build will be posted here in the future. 
+1. install [rust](https://www.rust-lang.org/tools/install)
 
----
-# steps
+2. clone this repository
 
-1. install golang
+3. clone [sha256 repo](https://github.com/yasushisakai/sha256)
 
-(set up your GO_PATH, if you haven't done that already)
+    this repo should live in the same directory as the main repo
 
-3. clone this repository & cd into your GO_PATH
+4. get db credentials from yasushi, save it in the root of this repo
 
-4. ```go get``` to install the dependencies
+5. ```cargo run --bin server --release```
 
-5. ```go run main.go```
-  
-6. check in your browser (http://localhost:8080)
+  this will compile the program and run it in port 8080
+
+the server will now run locally
