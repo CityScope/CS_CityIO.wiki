@@ -1,0 +1,9 @@
+# 0.5.0
+
+yet to come
+
+-------------------
+# 0.4.0
+https://github.com/CityScope/CS_CityIO/wiki/v0.4.0-proposal
+# 0.3.0
+https://github.com/CityScope/CS_CityIO/wiki/v0.3.0-proposal
