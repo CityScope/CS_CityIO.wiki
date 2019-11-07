@@ -1,6 +1,8 @@
-# 0.5.0
+# 0.5.0 (Proposal)
 
-yet to come
+- delete module
+- read past data via hash (save every single state in DB)
+- log access
 
 -------------------
 # 0.4.0
