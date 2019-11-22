@@ -50,6 +50,16 @@ params:
   
   tableName: name of table
 
-**becareful! will delete all data from memory cache and DB** 
+**be careful! will delete all data from memory cache and DB** 
 
+## delete module data
+```
+[GET] https://cityio.media.mit.edu/api/table/clear/:tablename/:modulename
+```
+params:
+  
+  tablename: name of table
+  modulename: name of module
+
+**be careful! will delete all data from memory cache and DB** 
 
